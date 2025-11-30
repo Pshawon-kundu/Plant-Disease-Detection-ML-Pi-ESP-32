@@ -1,0 +1,8 @@
+{
+  "licenseReport": {
+    "outputDir": "./licenses",
+    "excludePackages": [],
+    "includePrivatePackages": false,
+    "copyrightText": "Plant Sense - Smart Plant Care Management Application"
+  }
+}
